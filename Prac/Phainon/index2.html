@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width", initial-scale="1.0">
+        <title>Khaslana</title>
+        <link rel="stylesheet" href="style2.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <script src="app2.js" defer></script>
+    </head>
+    <body>
+        <!--Navbar Section-->
+        <nav class="navbar">
+            <div class="navbar__container">
+
+                <audio id="bg-music" src="music/bgmusic.mp3" loop></audio>
+                <button id="music-toggle" class="music__btn">
+                    <i id="music-icon" class="fa-solid fa-volume-high"></i>
+                </button>
+
+                <a href="#" id="navbar__Phainon">Phainon</a>
+                
+                <div class="navbar__toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+
+                <ul class="navbar__menu">
+
+                    <li class="navbar__items">
+                        <a href="#home" class="navbar__links" id="home-page">Home</a>
+                    </li>
+
+                    <li class="navbar__items">
+                        <a href="#about" class="navbar__links" id="about-page">About</a>
+                    </li>
+
+                    <li class="navbar__items">
+                        <a href="#gallery" class="navbar__links" id="gallery-page">Gallery</a>
+                    </li>
+
+                    <li class="navbar__btn">
+                        <a href="https://www.instagram.com/b.ploynapat/" class="button" id="contact-page">Contact Me</a>
+                    </li>
+
+                </ul>
+            </div>
+        </nav>
+        
+        <!--Hero Section-->
+        <div class="hero" id="home">
+            
+            <video autoplay muted loop class="hero__video">
+                <source src="video/background.mp4" type="video/mp4">
+            </video>
+
+            <div class="hero__container">
+                <h1 class="hero__heading">Thus Burns the <span>Dawn</span></h1>
+                <p class="hero__description">Conquer me, or conquer this World</p>
+                <button class="main__btn"><a href="https://hsr.hoyoverse.com/en-us/character?utm_source=hsrofficialweb&utm_medium=fab&utm_campaign=button&worldIndex=10&charIndex=6">Explore</a></button>
+            </div>
+
+        </div>
+        
+        <!--About me Section-->
+        <div class="main" id="about">
+            <div class="main__container">
+
+                <div class="main__img--container">
+                    <div class="main__img--card"><img src="img/Phai-about.jpg" alt="Phainon"></div>
+                </div>
+                
+                <div class="main__content">
+                    <h1>"Deliverer"</h1>
+                    <h2>Phainon<span> of Aedes Elysiae</span></h2>
+                    <p>Aedes Elysiae, a remote frontier village isolated from the world, now lives on only in cryptic legends.
+The Nameless hero, ████████, the Chrysos Heir holding the Coreflame of "Worldbearing," memorizes the ideals of the entire world, carries the fate of millions, and brings the first light of dawn to the new world
+—"But if dawn should never come, let this fury consume this body, and rise as tomorrow's blazing sun!"
+                    </p>
+                    <button class="main__btn"><a href="https://honkai-star-rail.fandom.com/wiki/Phainon/Lore">More Info</a></button>
+                </div>
+            
+            </div>
+        </div>
+
+        <!--Gallery Section-->
+        <div class="gallery" id="gallery">
+            <h1>Gallery</h1>
+            <div class="gallery__wrapper">
+                <div class="gallery__card"><img src="img/gallery/Phai1.webp" alt="Gallery Image 1"></div>
+                <div class="gallery__card"><img src="img/gallery/Phai2.webp" alt="Gallery Image 2"></div>
+                <div class="gallery__card"><img src="img/gallery/Phai3.webp" alt="Gallery Image 3"></div>
+                <div class="gallery__card"><img src="img/gallery/Phai4.webp" alt="Gallery Image 4"></div>
+                
+                </div>
+
+            </div>
+        </div>
+
+        <!--Youtube Section-->
+        <div class="video">
+            <div class="video__container">
+                <h1>Animated Short</h1>
+                <div class="video__card">
+                    <iframe src="https://www.youtube.com/embed/xQbetWZS-zs" 
+                        title="YouTube video" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+        <!--Footer Srction-->
+        <div class="footer__container">
+            <p>Created by Rainn</p>
+        </div>
+        
+    
+    <div id="lightbox">
+        <span id="lightbox-close">X</span>
+        <img id="lightbox-img" src="">
+    </div>
+
+    </body>
+
+</html>
